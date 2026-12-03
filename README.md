@@ -2,9 +2,6 @@
 
 本项目只做一件事：读取 FreeMind `.mm` 测试点，通过大模型理解整图业务上下文，再逐个叶子测试点生成完整测试用例，导出 CSV。一个测试点可以生成多条独立场景用例；不自动执行用例。
 
-## 安装依赖
-
-推荐 Python 3.11 及以上（本次使用 Python 3.12 验证）。Windows PowerShell 在项目目录执行：
 
 ```powershell
 python -m venv .venv
