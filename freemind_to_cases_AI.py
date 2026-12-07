@@ -19,7 +19,7 @@ load_dotenv(PROJECT_ROOT / ".env")  # 仅加载本项目配置；显式设置的
 
 # ===== LLM 配置 =====
 INCLUDE_PARENT = False  # 仅提取叶子节点
-FREEMIND_FILE = "具身智能数据平台V1.0测试点.mm"
+FREEMIND_FILE = "具身智能数据平台V1.1需求测试点.mm"
 DEFAULT_PROVIDER = "deepseek"
 
 # DeepSeek 请求参数，可在本项目 .env 中覆盖。
@@ -109,6 +109,7 @@ module_summaries 必须包含下方【模块路径】中的每个原始键。没
 
 cases_format = {
     "源测试点ID": "",
+    "所属产品": "",
     "所属模块": "",
     "用例名称": "",
     "前置条件": "",
